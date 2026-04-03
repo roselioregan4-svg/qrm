@@ -1,0 +1,7 @@
+{
+  "matched_samples": 84,
+  "correct_samples": 63,
+  "accuracy": 0.75,
+  "unmatched_predictions": 0,
+  "num_gt_images": 84
+}

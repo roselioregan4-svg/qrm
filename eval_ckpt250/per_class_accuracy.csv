@@ -1,0 +1,4 @@
+class,total,correct,accuracy
+Potato___Early_blight,164,161,0.981707
+Potato___Late_blight,212,178,0.839623
+Potato___healthy,32,29,0.906250

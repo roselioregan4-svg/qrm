@@ -1,0 +1,39 @@
+{
+  "dataset_root": "D:\\新建文件夹 (4)\\PlantVillage_full",
+  "raw_type": "color",
+  "class_mode": "from_file",
+  "source_split": "official_split",
+  "selected_classes": [
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy"
+  ],
+  "num_classes": 3,
+  "label2id": {
+    "Potato___Early_blight": 0,
+    "Potato___Late_blight": 1,
+    "Potato___healthy": 2
+  },
+  "split_stats": {
+    "train": {
+      "Potato___Early_blight": 711,
+      "Potato___Late_blight": 670,
+      "Potato___healthy": 102
+    },
+    "val": {
+      "Potato___Early_blight": 125,
+      "Potato___Late_blight": 118,
+      "Potato___healthy": 18
+    },
+    "test": {
+      "Potato___Early_blight": 164,
+      "Potato___Late_blight": 212,
+      "Potato___healthy": 32
+    }
+  },
+  "totals": {
+    "train": 1483,
+    "val": 261,
+    "test": 408
+  }
+}
